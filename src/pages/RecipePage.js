@@ -2,6 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import recipes from "../data/recipes";
 import ServingsSelector from "../components/ServingsSelector";
+import { RECIPE_ICONS } from "../components/RecipeIcons";
 import RecipeContent from "../components/RecipeContent";
 import LockedContent from "../components/LockedContent";
 import SourceNote from "../components/SourceNote";
@@ -262,6 +263,16 @@ function RecipePage() {
                 fetchPriority="high"
               />
             </picture>
+          </div>
+        )}
+        {!image && RECIPE_ICONS[recipe.icon] && (
+          <div className="recipe-image-wrap recipe-icon-wrap" aria-hidden="true">
+            <div className="recipe-icon-circle">
+              {(() => {
+                const Icon = RECIPE_ICONS[recipe.icon].Icon;
+                return <Icon className="recipe-icon" />;
+              })()}
+            </div>
           </div>
         )}
       </header>

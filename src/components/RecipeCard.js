@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { DOODLES } from "./Doodles";
+import { RECIPE_ICONS } from "./RecipeIcons";
 import { imageSrcSet, imageUrl } from "../config";
 import { formatMinutes, recipePath, recipeTimes } from "../utils/seo";
 import { platformName, sourceType } from "../utils/source";
@@ -9,7 +10,8 @@ const PLACEHOLDERS = [DOODLES.Beet, DOODLES.Tomato, DOODLES.PeaPod, DOODLES.Carr
 
 function RecipeCard({ recipe, index = 0 }) {
   const accent = ACCENTS[index % ACCENTS.length];
-  const Placeholder = PLACEHOLDERS[index % PLACEHOLDERS.length];
+  const recipeIcon = RECIPE_ICONS[recipe.icon];
+  const Placeholder = recipeIcon ? recipeIcon.Icon : PLACEHOLDERS[index % PLACEHOLDERS.length];
   const image = imageUrl(recipe.image);
 
   return (
@@ -25,7 +27,7 @@ function RecipeCard({ recipe, index = 0 }) {
             decoding="async"
           />
         ) : (
-          <Placeholder className="recipe-card-placeholder" />
+          <Placeholder className={recipeIcon ? "recipe-card-placeholder recipe-card-icon" : "recipe-card-placeholder"} />
         )}
         {recipe.locked && (
           <span className="card-badge" title="Recept uit een kookboek, met wachtwoord">

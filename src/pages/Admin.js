@@ -349,6 +349,7 @@ function Admin() {
         tags: draft.tagsText.split(",").map((t) => t.trim()).filter(Boolean),
         servings: draft.servings,
         image,
+        ...(draft.icon ? { icon: draft.icon } : {}),
       };
 
       if (draft.description.trim()) recipe.description = draft.description.trim();

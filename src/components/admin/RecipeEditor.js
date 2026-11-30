@@ -17,6 +17,7 @@ import {
 import { resizeImage } from "../../utils/image";
 import { imageUrl } from "../../config";
 import { platformName, sourceType } from "../../utils/source";
+import { RECIPE_ICONS } from "../RecipeIcons";
 
 export const CATEGORIES = [
   "Ontbijt", "Brunch", "Lunch", "Brood", "Soep", "Salade", "Voorgerecht", "Hoofdgerecht",
@@ -42,6 +43,7 @@ export function recipeToDraft(recipe, content) {
     tagsText: (recipe?.tags || []).join(", "),
     servings: recipe?.servings || 4,
     image: recipe?.image || "",
+    icon: recipe?.icon || "",
     newImage: null,
     description: recipe?.description || "",
     prepTime: recipe?.prepTime ? String(recipe.prepTime) : "",
@@ -392,6 +394,22 @@ function RecipeEditor({ draft, setDraft, onSave, onCancel, saving, bookUnlocked,
             )}
             <p className="hint">Wordt automatisch verkleind. Gebruik bij kookboekrecepten alleen je eigen foto.</p>
           </div>
+        </div>
+
+        <div className="icon-field">
+          <label className="field">
+            <span>Icoon <small>(als er geen foto is)</small></span>
+            <select value={draft.icon} onChange={(e) => update({ icon: e.target.value })}>
+              <option value="">Automatisch</option>
+              {Object.entries(RECIPE_ICONS).map(([key, { label }]) => (
+                <option key={key} value={key}>{label}</option>
+              ))}
+            </select>
+          </label>
+          {RECIPE_ICONS[draft.icon] && (() => {
+            const Icon = RECIPE_ICONS[draft.icon].Icon;
+            return <Icon className="icon-preview" />;
+          })()}
         </div>
       </fieldset>
 
