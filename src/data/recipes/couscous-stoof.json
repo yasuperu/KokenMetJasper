@@ -8,10 +8,10 @@
     "Stoofpot"
   ],
   "servings": 3,
-  "prepTime": 10,
-  "cookTime": 60,
   "image": "",
   "description": "Een kruidige groentestoof met kikkererwten en ras el hanout, geserveerd met couscous!",
+  "prepTime": 10,
+  "cookTime": 60,
   "ingredients": [
     {
       "id": "ui",
@@ -21,7 +21,7 @@
     {
       "id": "wortel",
       "name": "wortel",
-      "amount": 2
+      "amount": 1
     },
     {
       "id": "aubergine",
