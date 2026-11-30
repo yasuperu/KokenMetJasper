@@ -1,0 +1,134 @@
+{
+  "id": "couscous-stoof",
+  "title": "Couscous Stoof",
+  "category": "Hoofdgerecht",
+  "tags": [
+    "Vegetarisch",
+    "Marokkaans",
+    "Stoofpot"
+  ],
+  "servings": 3,
+  "prepTime": 10,
+  "cookTime": 60,
+  "image": "",
+  "description": "Een kruidige groentestoof met kikkererwten en ras el hanout, geserveerd met couscous!",
+  "ingredients": [
+    {
+      "id": "ui",
+      "name": "gele ui",
+      "amount": 1
+    },
+    {
+      "id": "wortel",
+      "name": "wortel",
+      "amount": 2
+    },
+    {
+      "id": "aubergine",
+      "name": "aubergine",
+      "amount": 1
+    },
+    {
+      "id": "courgette",
+      "name": "courgette",
+      "amount": 1
+    },
+    {
+      "id": "kikkererwten",
+      "name": "kikkererwten",
+      "amount": 1,
+      "unit": "blik"
+    },
+    {
+      "id": "olie",
+      "name": "olie",
+      "amount": 1,
+      "unit": "el"
+    },
+    {
+      "id": "boter",
+      "name": "boter",
+      "amount": 1,
+      "unit": "tl"
+    },
+    {
+      "id": "water",
+      "name": "water",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "rasElHanout",
+      "name": "ras el hanout",
+      "amount": 2,
+      "unit": "el"
+    },
+    {
+      "id": "kaneel",
+      "name": "kaneel",
+      "amount": 1,
+      "unit": "mespunt"
+    },
+    {
+      "id": "nootmuskaat",
+      "name": "nootmuskaat",
+      "amount": 1,
+      "unit": "mespunt"
+    },
+    {
+      "id": "bouillon",
+      "name": "bouillonblokje",
+      "amount": 1,
+      "note": "groente"
+    },
+    {
+      "id": "shoarmakruiden",
+      "name": "shoarmakruiden",
+      "amount": 1,
+      "unit": "el",
+      "note": "of döner- of vleeskruiden"
+    },
+    {
+      "id": "zout",
+      "name": "zout"
+    },
+    {
+      "id": "laurier",
+      "name": "laurierblad",
+      "amount": 1
+    },
+    {
+      "id": "couscous",
+      "name": "couscous",
+      "amount": 225,
+      "unit": "gr",
+      "group": "Couscous"
+    },
+    {
+      "id": "olijfolie",
+      "name": "olijfolie",
+      "amount": 1,
+      "unit": "el",
+      "group": "Couscous"
+    },
+    {
+      "id": "rasCouscous",
+      "name": "ras el hanout",
+      "amount": 1,
+      "unit": "tl",
+      "group": "Couscous"
+    }
+  ],
+  "instructions": [
+    "Snijd {ui} in halve ringen.",
+    "Verwarm een pan op middelhoog vuur en doe {olie} en {boter} erin. Wacht tot de boter uitgebubbeld is.",
+    "Doe de {ui:naam} in de pan, strooi er wat {zout:naam} over en laat de ui rustig karamelliseren tot hij zo bruin is als je wilt. Reken op ongeveer 20 minuten.",
+    "Snijd ondertussen {wortel}, {aubergine} en {courgette} in grove stukken.",
+    "Voeg de groente toe aan de pan, zet het vuur hoog en bak 7 minuten mee.",
+    "Voeg {rasElHanout}, {kaneel}, {nootmuskaat}, {shoarmakruiden}, {bouillon} (verkruimeld), {laurier} en {kikkererwten} (uitgelekt) toe, en daarna {water}. Proef pas aan het eind of er nog zout bij moet.",
+    "Breng aan de kook, zet het vuur op middel, doe een deksel op de pan en laat 20 minuten sudderen. Wordt het te droog, giet dan een scheutje water bij.",
+    "Maak ondertussen {couscous} volgens de verpakking en meng er {olijfolie} en {rasCouscous} door.",
+    "Laat de stoof daarna zonder deksel nog 10 minuten inkoken tot hij de gewenste dikte heeft. Haal het laurierblad eruit.",
+    "Serveer de stoof met de couscous."
+  ]
+}
