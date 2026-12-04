@@ -53,9 +53,22 @@
       "unit": "tl"
     },
     {
+      "id": "tomatenpuree",
+      "name": "tomatenpuree",
+      "amount": 1,
+      "unit": "tl"
+    },
+    {
+      "id": "komijnzaad",
+      "name": "komijnzaad",
+      "amount": 1,
+      "unit": "tl",
+      "note": "heel"
+    },
+    {
       "id": "water",
-      "name": "water",
-      "amount": 200,
+      "name": "kokend water",
+      "amount": 400,
       "unit": "ml"
     },
     {
@@ -121,13 +134,14 @@
   ],
   "instructions": [
     "Snijd {ui} in halve ringen.",
-    "Verwarm een pan op middelhoog vuur en doe {olie} en {boter} erin. Wacht tot de boter uitgebubbeld is.",
+    "Verwarm een hoge pan, braadpan of wok op middelhoog vuur en doe {olie} en {boter} erin. Wacht tot de boter uitgebubbeld is.",
     "Doe de ui in de pan, strooi er wat {zout:naam} over en laat in ongeveer 20 minuten rustig karamelliseren tot de gewenste kleur.",
     "Snijd ondertussen {wortel}, {aubergine} en {courgette} in grove stukken.",
     "Voeg de groente toe aan de pan, zet het vuur hoog en bak 7 minuten mee.",
+    "Voeg {komijnzaad} en {tomatenpuree} toe en bak 1 minuut mee.",
     "Laat {kikkererwten} uitlekken en verkruimel {bouillon}.",
-    "Voeg {rasElHanout}, {kaneel}, {nootmuskaat}, {shoarmakruiden}, het bouillonblokje, {laurier} en de kikkererwten toe, en daarna {water}.",
-    "Breng aan de kook, zet het vuur op middel, doe een deksel op de pan en laat 20 minuten sudderen. Wordt het te droog, giet dan een scheutje water bij.",
+    "Voeg {rasElHanout}, {kaneel}, {nootmuskaat}, {shoarmakruiden}, het bouillonblokje, {laurier}, de kikkererwten en wat zout toe, en daarna {water}.",
+    "Zet het vuur op middel, doe een deksel op de pan en laat 20 minuten sudderen.",
     "Maak ondertussen {couscous} volgens de verpakking en meng er {olijfolie} en {rasCouscous} door.",
     "Laat de stoof daarna zonder deksel nog 10 minuten inkoken tot hij de gewenste dikte heeft. Haal het laurierblad eruit en proef of er nog zout bij moet.",
     "Serveer de stoof met de couscous."
