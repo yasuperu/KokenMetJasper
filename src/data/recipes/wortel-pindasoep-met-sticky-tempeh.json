@@ -1,0 +1,129 @@
+{
+  "id": "wortel-pindasoep-met-sticky-tempeh",
+  "title": "Wortel-pindasoep met Sticky Tempeh",
+  "category": "Soep",
+  "tags": [
+    "Vegetarisch",
+    "Indisch"
+  ],
+  "servings": 4,
+  "image": "",
+  "description": "Een romige wortel-pindasoep met knapperige, sticky tempeh!",
+  "prepTime": 10,
+  "cookTime": 20,
+  "source": {
+    "type": "book",
+    "book": "Veggilaine",
+    "author": "Ghislaine Voogd",
+    "page": "86",
+    "url": "https://www.bol.com/nl/nl/p/veggilaine/9300000176624029/"
+  },
+  "ingredients": [
+    {
+      "id": "i1",
+      "name": "bospeen"
+    },
+    {
+      "id": "i2",
+      "name": "bosui"
+    },
+    {
+      "id": "i3",
+      "name": "extra kokosmelk of kokosroom"
+    },
+    {
+      "id": "i4",
+      "name": "gepelde tomaten"
+    },
+    {
+      "id": "i5",
+      "name": "geroosterde pinda's of seroendeng"
+    },
+    {
+      "id": "i6",
+      "name": "groentebouillonblokje"
+    },
+    {
+      "id": "i7",
+      "name": "ketjap manis"
+    },
+    {
+      "id": "i8",
+      "name": "knoflook"
+    },
+    {
+      "id": "i9",
+      "name": "lichte sojasaus"
+    },
+    {
+      "id": "i10",
+      "name": "limoensap"
+    },
+    {
+      "id": "i11",
+      "name": "neutrale olie"
+    },
+    {
+      "id": "i12",
+      "name": "olijfolie"
+    },
+    {
+      "id": "i13",
+      "name": "pindakaas"
+    },
+    {
+      "id": "i14",
+      "name": "pompoenpitten"
+    },
+    {
+      "id": "i15",
+      "name": "romige kokosmelk"
+    },
+    {
+      "id": "i16",
+      "name": "sambal badjak"
+    },
+    {
+      "id": "i17",
+      "name": "sambal badjak"
+    },
+    {
+      "id": "i18",
+      "name": "tempeh"
+    },
+    {
+      "id": "i19",
+      "name": "ui"
+    },
+    {
+      "id": "i20",
+      "name": "verse gember"
+    },
+    {
+      "id": "i21",
+      "name": "verse koriander"
+    },
+    {
+      "id": "i22",
+      "name": "water"
+    },
+    {
+      "id": "i23",
+      "name": "water"
+    }
+  ],
+  "bringIngredients": {
+    "v": 1,
+    "iterations": 1000,
+    "salt": "OKtdQGzowu51f2blf9J53w==",
+    "iv": "Kuy0FtgB60rfN/+N",
+    "data": "nnKpmUrrkT+zfIZkTYz8k3mJJ3AzA/CzdUq1kOGZ9OxoJCGU3lDzLoC6sVwIz1gV9PRxbQJ2QdTNAP3E96n2CYzz+2aB9yxElUxESTM1OsJDOhx2/HtBwP91rUVqRKZI2REQ3g+VX6bNRTNRxpR0PKCO4KfdAGnISVix3pZ+JNulGFeApH6Gy2GzBLzVE4RZAs35WK12IWsud1fTBpTrc/OWPdThbBocaspEzNecNgMD6YM2UO5bW+BweWjjdJTJLycRjs3Z1WoG91LwmiepIvQ7i7nj3oy/ok1v0NiStfEqJQYiUW/Zip4XGs3FZwX63rjiv7oe3j2f4+nbzyG16CRo/WwR/ASbF94nLxlWo3SnyxaOPyNWsJyZKqodmikg5TqVjGGbHhdZwu8kdIZ5uzb1R+Edo2jBFyRkCTSLXLYK53y1O/MIMLTN+d0/iNFzf6Lh+zDrT0Zx1//VNdVXvrcPk7xr7NDfBVr5gszTwqAusSt2T/SLnJUYDYrRIV6NkCOoVC9LRO0uSnGusymhJlJ/MbysjYrVL30qSerg5wDAQuzDleXGGxend3pYClhgDKYN/kA6BnayUZD+JWCqJkrsIeEj5E3K+IB3fec1Wu6rrLUS+56o87rLuIjyLKjsHlBbGlf9z50UVdrKgfT31OnMU8FvvkmYxz0Oxi+BifIDrUuOgnljdI+KcmOPfoxrNvtUyO6Z9epfSDUiw+QQFNKUiMiLiJUrmo1foE+2V/Ab7CGfZaBv4cP8v3TiZg+t9k5+lGzjM9WMd60HaY9wlH3xshrbm2eiohDbEViBP0H9/voyKTbCvlV961pqRsJssBZHPxGhhE1Q8mgEgBgr1HUFnxhel9V41G+IPH32iKBMMSZOZqBrWg97LMXaptUiDGDVxv13jV1hhMl6BfzRyNABQq/5XIgvd5JfJL3ye0G72E56bsXo6ZiE65Rv9MugNbOPl1vb3QflxTHKLv/2pvR9quUkmeIadChixTGr+UnBn15gu2NAcTfThI0K6lj2HeAoK5LIW+T3oDLknY9fQ8E3/I8h4GQY9NOfN9IhiHfEllSQQ5DiOOWLqRlb5pViV1yfCKZqXnYk8XWEvDkz3smQ4QvcZ1kUr1edQyeY+UgGCcBk7q3L4X0qonObZ23CVsJwyV1zvlX2vF73OdEbyvkK4Vxy0JBCuuFJmDYgP4UrxrUzJba4GSdl6Hj075xjEkql15ZumGUNt65MsVMXNunCXld792Aqxb32I53lPFPEkq5XwyCuoR15uL2r6hOYrxzm9we0CL4efNWnQLmu0kjfA+iB12Zhp4C+ztDdW2++OsmTH7mg8cJG1fvj3I+pxOic0paAwGsOpWLR601RgCozHaglo2rHqOmf+i6Rza0N9qS3AEI+gsfEywV3tVX4YHVujw+DWIGxk4tkTXPcYGTi5LrOpSMo+cuqN5edWLFTfMtjPhey309FPOtep6yNPI98zPagVB9jInwXNu+JxpowSfFEhrR381JTzhC2OUteXk+dnEoCk3Si/U8cPysg1zqHT1y5z4xa1v9cB9eBiWfPUfx1RW4jEozM8dyrwjpGMt31IT27zzFKj32HmcAA"
+  },
+  "locked": {
+    "v": 1,
+    "iterations": 250000,
+    "salt": "fo7lo7QE/EyDMkD41BA3yg==",
+    "iv": "tkgr6gc1XsZbIYMK",
+    "data": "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"
+  }
+}
