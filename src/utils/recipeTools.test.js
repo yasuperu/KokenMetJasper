@@ -191,3 +191,12 @@ test("publicIngredients: geen groepen of toelichtingen, neutrale volgorde", () =
     { id: "i3", name: "olijfolie", amount: 4, unit: "el" },
   ]);
 });
+
+test("autoLinkStep: twee ingrediënten met dezelfde naam", () => {
+  const ings = [
+    { id: "sambal", name: "sambal badjak", amount: 3, unit: "el" },
+    { id: "sambal2", name: "sambal badjak", amount: 1, unit: "el" },
+  ];
+  expect(autoLinkStep("Voeg 3 el sambal badjak toe.", ings)).toBe("Voeg {sambal} toe.");
+  expect(autoLinkStep("Bak met 1 el sambal badjak.", ings)).toBe("Bak met {sambal2}.");
+});

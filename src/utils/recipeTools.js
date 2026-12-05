@@ -269,6 +269,8 @@ export function autoLinkStep(text, ingredients) {
       .join("");
 
   let out = text;
+  // Eerst alle hoeveelheden, dan pas de namen: anders pikt de naam van het ene
+  // ingrediënt de tekst van een ander met dezelfde naam in ("1 el sambal" vs "3 el sambal")
   for (const ing of sorted) {
     if (ing.amount != null) {
       const full = formatIngredient(ing, 1);
@@ -282,6 +284,8 @@ export function autoLinkStep(text, ingredients) {
         : `(?<![\\p{L}\\d])(?:${amounts})\\s+(?:${names})(?![\\p{L}])`;
       out = replaceOutside(out, new RegExp(pattern, "giu"), `{${ing.id}}`);
     }
+  }
+  for (const ing of sorted) {
     const names = [...new Set([ing.plural || pluralize(ing.name), ing.name])];
     for (const n of names) {
       out = replaceOutside(out, new RegExp(`(?<![\\p{L}])${escapeRegex(n)}(?![\\p{L}])`, "giu"), `{${ing.id}:naam}`);

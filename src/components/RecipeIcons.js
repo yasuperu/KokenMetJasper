@@ -278,6 +278,30 @@ export function Tajine(props) {
   );
 }
 
+/* ---------- Soep ---------- */
+
+export function Soep(props) {
+  return (
+    <Svg {...props}>
+      <path d="M34 22c-3-5 3-8 0-13M46 20c-3-5 3-8 0-13M58 22c-3-5 3-8 0-13" fill="none" {...thin} opacity=".6" />
+      {/* diep bord */}
+      <ellipse cx="48" cy="48" rx="40" ry="12" fill="var(--cream-light)" {...L} />
+      <path d="M8 48c2 16 18 28 40 28s38-12 40-28" fill="var(--cream-light)" {...L} />
+      {/* oranje soep met een romige krul */}
+      <ellipse cx="48" cy="48" rx="32" ry="8" fill="var(--carrot)" {...thin} />
+      <path d="M34 48c4-4 12-4 14 0s10 4 14 0" fill="none" stroke="var(--cream-light)" strokeWidth="2.6" strokeLinecap="round" />
+      {/* sticky tempeh */}
+      <path d="M26 44l9-5 3 3-9 5zM56 40l10 2-1 4-10-2z" fill="#8a5a33" {...thin} />
+      {/* bosui en pitten */}
+      <circle cx="44" cy="44" r="2.2" fill="var(--leaf-light)" {...thin} />
+      <circle cx="68" cy="49" r="2.2" fill="var(--leaf-light)" {...thin} />
+      <circle cx="36" cy="51" r="2.2" fill="var(--leaf-light)" {...thin} />
+      <ellipse cx="56" cy="52" rx="2.6" ry="1.4" fill="var(--leaf)" {...thin} />
+      <path d="M20 58c6 7 14 10 22 11" fill="none" stroke={INK} strokeWidth="1.8" strokeLinecap="round" opacity=".25" />
+    </Svg>
+  );
+}
+
 /* ---------- Overzicht ---------- */
 
 export const RECIPE_ICONS = {
@@ -295,4 +319,5 @@ export const RECIPE_ICONS = {
   taco: { label: "Taco", Icon: Taco },
   stoofpot: { label: "Stoofpot", Icon: Stoofpot },
   tajine: { label: "Tajine", Icon: Tajine },
+  soep: { label: "Soep", Icon: Soep },
 };
