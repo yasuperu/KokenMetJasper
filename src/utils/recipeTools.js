@@ -66,7 +66,7 @@ const COUNT_UNITS = [
   "plak", "plakje", "snufje", "scheut", "scheutje", "handje", "handvol", "kop", "kopje",
   "mespunt", "mespuntje", "stengel", "krop", "pot", "potje", "knijp", "beker", "bekertje",
   "glas", "schijf", "schijfje", "blaadje", "druppel", "bol", "bakje", "fles", "flesje",
-  "blok", "sneetje", "snee", "stukje", "stuk", "teen", "snuf",
+  "blok", "sneetje", "snee", "stukje", "stuk", "teen", "snuf", "rol", "rolletje", "vel", "velletje",
 ];
 
 const SIZE_WORDS = ["klein", "kleine", "groot", "grote", "middelgroot", "middelgrote", "flink", "flinke", "ruim", "ruime"];

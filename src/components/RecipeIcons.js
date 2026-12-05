@@ -302,6 +302,36 @@ export function Soep(props) {
   );
 }
 
+/* ---------- Plaattaart ---------- */
+
+export function Plaattaart(props) {
+  return (
+    <Svg {...props}>
+      <g transform="translate(-6 -6) scale(1.13)">
+      {/* bladerdeeg met rand, iets schuin van boven */}
+      <path d="M10 30l70-8 8 40-72 10z" fill="#e9c27a" {...L} />
+      <path d="M18 34l56-6 6 30-58 8z" fill="#f4e3b8" {...thin} />
+      {/* pompoen halve maantjes */}
+      <path d="M26 40c4-5 11-5 14 0z" fill="var(--carrot)" {...thin} />
+      <path d="M50 36c4-5 11-5 14 0z" fill="var(--carrot)" {...thin} />
+      <path d="M34 56c4-5 11-5 14 0z" fill="var(--carrot)" {...thin} />
+      <path d="M58 52c4-5 11-5 14 0z" fill="var(--carrot)" {...thin} />
+      {/* prei-ringen en spruitjes */}
+      <circle cx="44" cy="46" r="3.6" fill="none" stroke="var(--leaf-light)" strokeWidth="2.6" />
+      <circle cx="68" cy="42" r="3.6" fill="none" stroke="var(--leaf-light)" strokeWidth="2.6" />
+      <circle cx="28" cy="52" r="4" fill="var(--leaf)" {...thin} />
+      <circle cx="56" cy="46" r="4" fill="var(--leaf)" {...thin} />
+      {/* feta en pecan */}
+      <rect x="38" y="36" width="5" height="5" rx="1" fill="#fff" {...thin} />
+      <rect x="62" y="58" width="5" height="5" rx="1" fill="#fff" {...thin} />
+      <rect x="24" y="44" width="4" height="4" rx="1" fill="#fff" {...thin} />
+      <ellipse cx="50" cy="58" rx="3" ry="2" fill="#8a5a33" {...thin} />
+      <ellipse cx="72" cy="48" rx="3" ry="2" fill="#8a5a33" {...thin} />
+      </g>
+    </Svg>
+  );
+}
+
 /* ---------- Overzicht ---------- */
 
 export const RECIPE_ICONS = {
@@ -320,4 +350,5 @@ export const RECIPE_ICONS = {
   stoofpot: { label: "Stoofpot", Icon: Stoofpot },
   tajine: { label: "Tajine", Icon: Tajine },
   soep: { label: "Soep", Icon: Soep },
+  plaattaart: { label: "Plaattaart", Icon: Plaattaart },
 };

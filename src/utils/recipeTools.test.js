@@ -200,3 +200,9 @@ test("autoLinkStep: twee ingrediënten met dezelfde naam", () => {
   expect(autoLinkStep("Voeg 3 el sambal badjak toe.", ings)).toBe("Voeg {sambal} toe.");
   expect(autoLinkStep("Bak met 1 el sambal badjak.", ings)).toBe("Bak met {sambal2}.");
 });
+
+test("rol als telwoord", () => {
+  expect(parseIngredientLine("1 rol bladerdeeg (koelvers)")).toEqual({ amount: 1, unit: "rol", name: "bladerdeeg", note: "koelvers" });
+  const { formatIngredient } = require("./formatIngredient");
+  expect(formatIngredient({ name: "bladerdeeg", amount: 1, unit: "rol" }, 2)).toBe("2 rollen bladerdeeg");
+});
