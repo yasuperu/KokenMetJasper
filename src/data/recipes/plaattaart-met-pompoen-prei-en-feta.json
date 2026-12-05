@@ -1,0 +1,102 @@
+{
+  "id": "plaattaart-met-pompoen-prei-en-feta",
+  "title": "Plaattaart met Pompoen, Prei en Feta",
+  "category": "Hoofdgerecht",
+  "tags": [
+    "Vegetarisch",
+    "Oven"
+  ],
+  "servings": 4,
+  "image": "",
+  "icon": "plaattaart",
+  "description": "Een herfstige plaattaart van bladerdeeg met pompoen, prei, spruitjes, feta en pecannoten op een basis van kerrie en mosterd!",
+  "prepTime": 30,
+  "cookTime": 30,
+  "source": {
+    "type": "book",
+    "book": "Veggilaine",
+    "author": "Ghislaine Voogd",
+    "page": "132",
+    "url": "https://www.bol.com/nl/nl/p/veggilaine/9300000176624029/"
+  },
+  "ingredients": [
+    {
+      "id": "i1",
+      "name": "balsamico crema"
+    },
+    {
+      "id": "i2",
+      "name": "bladerdeeg"
+    },
+    {
+      "id": "i3",
+      "name": "crème fraîche"
+    },
+    {
+      "id": "i4",
+      "name": "ei"
+    },
+    {
+      "id": "i5",
+      "name": "feta"
+    },
+    {
+      "id": "i6",
+      "name": "grove mosterd"
+    },
+    {
+      "id": "i7",
+      "name": "hokkaido-pompoen"
+    },
+    {
+      "id": "i8",
+      "name": "honing of ahornsiroop"
+    },
+    {
+      "id": "i9",
+      "name": "kaneel"
+    },
+    {
+      "id": "i10",
+      "name": "kerriepoeder"
+    },
+    {
+      "id": "i11",
+      "name": "knoflook"
+    },
+    {
+      "id": "i12",
+      "name": "olijfolie"
+    },
+    {
+      "id": "i13",
+      "name": "pecannoten"
+    },
+    {
+      "id": "i14",
+      "name": "prei"
+    },
+    {
+      "id": "i15",
+      "name": "spruiten"
+    },
+    {
+      "id": "i16",
+      "name": "zout en peper"
+    }
+  ],
+  "bringIngredients": {
+    "v": 1,
+    "iterations": 1000,
+    "salt": "RkIrhycPw8oPM0/D0bB9TA==",
+    "iv": "qqFDYFKK3HdIKEet",
+    "data": "xs3Xu8vAH8xbsSqnMb+XCGKkpC517QpKBprfcuHYKH3ICjwVDklqXmsNzZ12cWbHoWNcPYzvYPZuYWzSdWz5Fq5N7bTv58L6cnok1NEF//2gH5ObC5x3ZoCFB4EzLmPJSPrsOVjM6heetA7tovrM0cIprZrGryfT7UhHzsiMSs6/cM4vlCLcvdijJZ1P/KaR7EmLLYmk7Wcr9di1Fh6Fq/lg49XmAYP2RaqgvtkSOLER+jH7drIuuPcn/0RyJa879u0brzxZps0WzbaanNfJM9s2AzAxl9x4nkhLe36fU2oyxEBam06+BMW8RsAN+7CbDHbndiFXbPQCmn74/pSyEtfPvbBkMgYKddPI4kg57nhnH7pg8nULnZ55gfXl2LEtlZtxyjrhsKZ1+mtZUEY9c79SOQ4iSGhkP957fLEmAi1Ehv/b0DwnzfNBl4wGOG6PtGn59bEYCT59FKNo+Eym31Vg+poHIqLL6gz/s9hkCrpUCSIaET0aQTpfUWRK6fM7lWrMPISIA/7CdqrjsC6remYDuqrNylkgdYq49kVZW28V0fVgtw7E2PqkhqwwrUxR2ZkuXtDGIkGQy7v0bBjcGFTprnX1fXi00aynI0GUJkVJMKCOEUgPweL8CSSxOawZTW4m6jlKcCJfuGxhd3em4pr34yzRnVVKuVMXCtSOJSj31thHKL/4l/n9lC1hs/5ioDlZIZNU48yki9r6Av0hCRXF3X8jE+pGYxwCXpbfANZnDFH59DNiHhJja7LlJyIAu/+y/bqz41xPpW7Cv0lsxdmyGGcJriA8dujuGXTjmAPDkta0FUsVPo25tpBaMRoaPRHBnlR6gPcigA99SRpXMa6/ibwrPibQl6s5mHa44N//ClOzJ+0AL8JbkOZ+5InA5fwH7nXvsNPyNpFv66Wq15GbkcAz7HaN6DGD1rm1i5Zxby/1YjPPpkYZKwOCdB/AY677UfZ4uo0ZtM5jgvVtFUlcVArgUPTtnlcTdSlLyqU67VhI9/+fo8h9toEsNXbiXRznX32/GdeA8g4ZbokKGTa4k4MACjIP+/hULL/bfLndMAgXAVgvzBXVUZApcjk+vR3t7WohKnt43aNyIIISU+HpA/h+bZe23vE="
+  },
+  "locked": {
+    "v": 1,
+    "iterations": 250000,
+    "salt": "kW5K0xOACLC2QamdThtTgw==",
+    "iv": "W5BrTznjA/SqUITq",
+    "data": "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"
+  }
+}
